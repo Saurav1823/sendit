@@ -17,7 +17,7 @@ const connectDB = async () => {
         { timestamp: 1 },
         { expireAfterSeconds: 864000 }
       );
-      console.log('✅ TTL index created for download_logs collection');
+      console.log('✅ TTL index created for download');
     }
 
     mongoose.connection.on('error', (err) => {
